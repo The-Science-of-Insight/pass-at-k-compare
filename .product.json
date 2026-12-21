@@ -1,0 +1,17 @@
+{
+ "repo": "rlvr-passk-check",
+ "dist": "soi-rlvr-passk-check",
+ "tool": "rlvr_passk_check",
+ "version": "0.1.0",
+ "domain": "slm",
+ "study_date": "2026-12-15",
+ "slug": "rlvr-claims",
+ "headline": "In simulation, simultaneous pass@k bands rarely misjudged identical models with exact checkers",
+ "description": "In simulation, simultaneous pass@k bands rarely misjudged identical models with exact checkers. From a Science of Insight case study.",
+ "topics": [
+  "fine-tuning",
+  "small-language-models",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/slm/2026-12-15/case/"
+}
