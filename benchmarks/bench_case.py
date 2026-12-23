@@ -1,7 +1,7 @@
 """Benchmark case for rlvr_passk_check: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import rlvr_passk_check as tool
+import pass_at_k_compare as tool
 
 SIZES = {"small": 200, "large": 5000}
 

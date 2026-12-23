@@ -1,8 +1,8 @@
-site_name: rlvr-passk-check
+site_name: pass-at-k-compare
 site_description: "In simulation, simultaneous pass@k bands rarely misjudged identical models with exact checkers"
-site_url: https://the-science-of-insight.github.io/rlvr-passk-check/
-repo_url: https://github.com/The-Science-of-Insight/rlvr-passk-check
-repo_name: The-Science-of-Insight/rlvr-passk-check
+site_url: https://the-science-of-insight.github.io/pass-at-k-compare/
+repo_url: https://github.com/The-Science-of-Insight/pass-at-k-compare
+repo_name: The-Science-of-Insight/pass-at-k-compare
 theme:
   name: material
   features: [content.code.copy]

@@ -1,6 +1,8 @@
 {
- "repo": "rlvr-passk-check",
- "dist": "soi-rlvr-passk-check",
+ "repo": "pass-at-k-compare",
+ "dist": "soi-pass-at-k-compare",
+ "module": "pass_at_k_compare",
+ "old_repo": "rlvr-passk-check",
  "tool": "rlvr_passk_check",
  "version": "0.1.0",
  "domain": "slm",

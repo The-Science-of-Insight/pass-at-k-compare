@@ -12,7 +12,7 @@ from math import comb
 import numpy as np
 
 inv = load_study()
-import rlvr_passk_check as rpc
+import pass_at_k_compare as rpc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHARED = ("k_grid", "passk_table", "passk_curve", "paired_band", "t_quantile", "run_level_test", "combined_test")

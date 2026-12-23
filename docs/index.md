@@ -1,22 +1,24 @@
-# rlvr-passk-check
+# pass-at-k-compare
 
-[![CI](https://github.com/The-Science-of-Insight/rlvr-passk-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/rlvr-passk-check/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-rlvr-passk-check.svg)](https://pypi.org/project/soi-rlvr-passk-check/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/rlvr-passk-check/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/pass-at-k-compare/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/pass-at-k-compare/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-pass-at-k-compare.svg)](https://pypi.org/project/soi-pass-at-k-compare/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/pass-at-k-compare/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, simultaneous pass@k bands rarely misjudged identical models with exact checkers.**
 
 rlvr_passk_check, a Python tool, takes per-problem counts of correct answers from a base model and one or more trained runs and returns pass@k, a paired band across k, where the trained model is ahead or behind, and whether a crossover is certified. Use it to judge a reinforcement learning gain once the checker is audited. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `rlvr_passk_check`. Import it as `pass_at_k_compare`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Small-model fine-tuning case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-15/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/slm/2026-12-15/software/) · [research log](https://insight.agenticstandardmodel.ai/slm/2026-12-15/log/).
+Small-model fine-tuning case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-15/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/slm/2026-12-15/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/slm/2026-12-15/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-rlvr-passk-check
+pip install soi-pass-at-k-compare
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import rlvr_passk_check
+import pass_at_k_compare
 ```
 
 ```bash
-rlvr-passk-check --help          # or: python -m rlvr_passk_check --help
+pass-at-k-compare --help          # or: python -m pass_at_k_compare --help
 ```
 
 | Function |
@@ -41,6 +43,10 @@ rlvr-passk-check --help          # or: python -m rlvr_passk_check --help
 | `run_level_test(D, level=0.95)` |
 | `combined_test(Dp, rng, level=0.95)` |
 | `compare(base, trained, n, boot=B_BOOT, seed=0, level=0.95)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -107,7 +113,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/rlvr-passk-check/](https://the-science-of-insight.github.io/rlvr-passk-check/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/pass-at-k-compare/](https://the-science-of-insight.github.io/pass-at-k-compare/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 
